@@ -1,0 +1,43 @@
+.marketing-form-wrapper {
+    max-width: 760px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.marketing-form-wrapper h2 {
+    margin-bottom: 10px;
+    color: #1f2937;
+}
+
+.marketing-form-wrapper p {
+    margin-bottom: 24px;
+    color: #4b5563;
+}
+
+.mform .fitem {
+    margin-bottom: 18px;
+}
+
+.mform input[type="text"],
+.mform input[type="email"],
+.mform textarea,
+.mform select {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.mform textarea {
+    min-height: 120px;
+}
+
+.mform .btn-primary {
+    background: #2563eb;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
